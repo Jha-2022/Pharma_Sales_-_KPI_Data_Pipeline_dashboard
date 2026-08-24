@@ -1,0 +1,13 @@
+category,prescription_flag,total_units,total_revenue
+Allergy,N,30717,1378734.94
+Allergy,Y,30246,1389964.95
+Antibiotic,N,31358,1482014.8
+Antibiotic,Y,34046,1464491.06
+Cardiac,N,60046,2604473.59
+Cardiac,Y,65489,2922793.04
+Diabetes,N,62962,2772296.18
+Diabetes,Y,63096,2795165.28
+Gastro,N,32314,1424863.36
+Gastro,Y,32500,1454652.43
+Pain Relief,N,32435,1387022.52
+Pain Relief,Y,30983,1371918.35
